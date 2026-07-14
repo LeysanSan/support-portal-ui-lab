@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Equipment</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <style>
+        body {
+            background: #f5f6f8;
+        }
+
+        .card {
+            border: none;
+            border-radius: 14px;
+        }
+
+        .card:hover {
+            transform: translateY(-3px);
+            transition: .2s;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+
+        <div class="container-xl">
+
+            <a class="navbar-brand" href="#">
+                Portale Assistenza
+            </a>
+
+            <div class="navbar-nav">
+
+                <a class="nav-link active" href="#">Dashboard</a>
+                <a class="nav-link" href="#">Account</a>
+                <a class="nav-link" href="#">Contatti</a>
+                <a class="nav-link" href="#">Workplace</a>
+                <a class="nav-link" href="#">Apparecchiature</a>
+                <a class="nav-link" href="#">Ticket</a>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+    <div class="container-xl py-4">
+
+        <h1>Apparecchiature</h1>
+
+        <input class="form-control mb-4" placeholder="Cerca dispositivo...">
+
+        <table class="table table-hover">
+
+            <thead>
+                <tr>
+                    <th>Nome</th>
+                    <th>Categoria</th>
+                    <th>Workplace</th>
+                    <th>Utente</th>
+                    <th>Stato</th>
+                </tr>
+            </thead>
+
+            <tbody>
+
+                <tr>
+                    <td>PC001</td>
+                    <td>PC</td>
+                    <td>WP-015</td>
+                    <td>Mario Rossi</td>
+                    <td>🟢 Online</td>
+                </tr>
+
+                <tr>
+                    <td>PR005</td>
+                    <td>Stampante</td>
+                    <td>Marketing</td>
+                    <td>-</td>
+                    <td>🟢 Online</td>
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+</body>
+
+</html>
